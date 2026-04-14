@@ -24,7 +24,7 @@ public class TheaterReservations {
         System.out.println("How many tickets would you like?: ");
         int ticketAmount = myScanner.nextInt();
 
-        System.out.println(" ");
+        System.out.println("  ");
 
         if (ticketAmount == 1) {
             System.out.println(ticketAmount + " ticket reserved for " + date + " under " + lastName + ", " + firstName);
