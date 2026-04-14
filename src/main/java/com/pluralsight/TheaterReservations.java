@@ -32,6 +32,8 @@ public class TheaterReservations {
             System.out.println(ticketAmount + " tickets reserved for " + date + " under " + lastName + ", " + firstName);
         }
 
+        myScanner.close();
+
 
 
 
